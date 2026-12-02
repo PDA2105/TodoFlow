@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chính Sách Bảo Mật - TodoFlow</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 760px;
+        margin: 40px auto;
+        padding: 0 20px;
+        line-height: 1.65;
+        color: #1e293b;
+        background: #f8fafc;
+      }
+      h1, h2 { color: #0f172a; }
+      code {
+        background: #e2e8f0;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Chính Sách Bảo Mật — TodoFlow (v1.0.0)</h1>
+    <p><em>Cập nhật lần cuối: 03/12/2026</em></p>
+    <p>
+      <strong>TodoFlow</strong> hoạt động theo mô hình <strong>Local-First</strong>. Mọi dữ liệu công việc,
+      ghi chú, ảnh đính kèm và cài đặt cá nhân đều được lưu hoàn toàn trên trình duyệt của bạn (IndexedDB &amp;
+      <code>chrome.storage.local</code>).
+    </p>
+    <h2>1. Thu thập dữ liệu</h2>
+    <p>
+      TodoFlow <strong>không</strong> thu thập, theo dõi, phân tích hành vi người dùng hay gửi dữ liệu về máy chủ bên ngoài.
+    </p>
+    <h2>2. Quyền hạn tối thiểu</h2>
+    <ul>
+      <li><code>storage</code>: Lưu cài đặt giao diện, danh mục và cấu hình tùy chọn trên máy.</li>
+      <li><code>alarms</code> &amp; <code>notifications</code>: Nhắc nhở công việc quá hạn theo lịch.</li>
+    </ul>
+    <h2>3. Tính năng AI tùy chọn (BYOK)</h2>
+    <p>
+      Tính năng AI mặc định tắt. Chỉ khi người dùng chủ động bật, nhập API Key cá nhân và cấp quyền
+      <code>optional_host_permissions</code>, nội dung công việc được chọn mới được gửi trực tiếp tới nhà cung cấp AI (Google Gemini, OpenAI hoặc DeepSeek).
+    </p>
+  </body>
+</html>

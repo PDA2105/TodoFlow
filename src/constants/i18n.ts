@@ -1,0 +1,85 @@
+export const UI_TEXT = {
+  appName: 'TodoFlow',
+  appSubtitle: 'Tiện ích Tab mới',
+  views: {
+    groupTitle: 'CHẾ ĐỘ XEM',
+    tree: 'Danh sách cây',
+    kanban: 'Bảng Kanban',
+    calendar: 'Lịch trong tuần',
+  },
+  filters: {
+    groupTitle: 'BỘ LỌC THÔNG MINH',
+    all: 'Tất cả công việc',
+    today: 'Hôm nay',
+    dueSoon: 'Sắp hết hạn (<24h)',
+    overdue: 'Quá hạn',
+    hasAttachments: 'Có tệp đính kèm',
+  },
+  categories: {
+    groupTitle: 'DANH MỤC',
+    work: 'Công việc',
+    study: 'Học tập',
+    personal: 'Cá nhân',
+  },
+  actions: {
+    addTask: 'Thêm công việc mới',
+    addSubtask: 'Thêm việc con mới',
+    searchPlaceholder: 'Tìm kiếm công việc, nhãn, hạn chót... (Ctrl + K)',
+    exportData: 'Xuất dữ liệu',
+    importData: 'Nhập dữ liệu',
+    settings: 'Cài đặt',
+    deleteTask: 'Xóa công việc',
+    undo: 'Hoàn tác',
+    cancel: 'Hủy',
+    save: 'Lưu thay đổi',
+  },
+  status: {
+    todo: 'Cần làm',
+    in_progress: 'Đang làm',
+    done: 'Hoàn thành',
+  },
+  deadline: {
+    label: 'Hạn chót',
+    quick2Hours: '+2 giờ',
+    quickEndOfDay: 'Cuối ngày',
+    quickTomorrow: 'Ngày mai',
+    quickWeekend: 'Cuối tuần',
+    clearDeadline: 'Xóa hạn chót',
+    overduePrefix: 'Trễ',
+    remainingPrefix: 'Còn',
+    unscheduledTitle: 'Chưa có hạn chót',
+  },
+  detailPanel: {
+    title: 'Chi tiết công việc',
+    subtasksTitle: 'Việc con',
+    attachmentsTitle: 'Tệp đính kèm',
+    pasteHint: 'Nhấn Ctrl + V để dán ảnh chụp màn hình',
+    notesTitle: 'Ghi chú',
+    notesPlaceholder: 'Nhập ghi chú chi tiết cho công việc...',
+  },
+  ai: {
+    breakdownBtn: 'Chia nhỏ bằng AI',
+    extractFromImageBtn: 'Tạo việc từ ảnh',
+    previewTitle: 'Đề xuất từ Trợ lý AI (Chọn mục muốn thêm)',
+    applyBtn: 'Áp dụng vào danh sách',
+    generating: 'AI đang phân tích công việc...',
+    privacyWarning:
+      'Nội dung công việc này sẽ được gửi tới nhà cung cấp AI bạn đã cấu hình. Không sử dụng với dữ liệu chứa mật khẩu hoặc mã OTP.',
+  },
+  emptyStates: {
+    noTasksTitle: 'Chưa có công việc nào',
+    noTasksDesc: 'Bấm "Thêm công việc mới" để bắt đầu sắp xếp ngày làm việc của bạn.',
+    noFilterMatchTitle: 'Không tìm thấy công việc phù hợp',
+    noFilterMatchDesc: 'Thử thay đổi từ khóa tìm kiếm hoặc chọn bộ lọc khác.',
+  },
+  errors: {
+    storageFull:
+      'Bộ nhớ trình duyệt đã đầy. Hãy xuất bản sao lưu JSON và dọn dẹp các tệp đính kèm cũ.',
+    dbSaveFailed: 'Không thể lưu thay đổi vào cơ sở dữ liệu cục bộ. Vui lòng thử lại.',
+    invalidImportFile:
+      'Tệp nhập vào không đúng định dạng TodoFlow JSON (phiên bản 1) hoặc bị hỏng.',
+    cycleDetected: 'Không thể di chuyển công việc cha vào bên trong chính việc con của nó.',
+    aiRequestFailed:
+      'Không thể kết nối tới dịch vụ AI. Kiểm tra lại API Key hoặc kết nối mạng.',
+  },
+} as const;
