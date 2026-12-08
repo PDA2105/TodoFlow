@@ -1,7 +1,7 @@
 {
   "name": "todoflow",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.2",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,7 +9,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "tsc --noEmit",
-    "package": "powershell -NoProfile -Command \"$ProgressPreference='SilentlyContinue'; New-Item -ItemType Directory -Path release -Force | Out-Null; Compress-Archive -Path dist\\* -DestinationPath release\\todoflow-v1.0.0.zip -Force\""
+    "package": "powershell -NoProfile -Command \"$ProgressPreference='SilentlyContinue'; New-Item -ItemType Directory -Path release -Force | Out-Null; Compress-Archive -Path dist\\* -DestinationPath release\\todoflow-v1.0.2.zip -Force\""
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

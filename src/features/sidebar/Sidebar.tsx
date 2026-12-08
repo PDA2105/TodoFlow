@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { useState, type FormEvent } from 'react';
 import { UI_TEXT } from '../../constants/i18n';
+import { getAppVersion } from '../../constants/version';
 import type { SmartFilter, ViewMode } from '../../types/view';
 
 interface SidebarProps {
@@ -73,7 +74,7 @@ export function Sidebar({
             {UI_TEXT.appName}
           </span>
           <span className="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">
-            v1.0.0
+            v{getAppVersion()}
           </span>
         </div>
         <p className="text-xs text-slate-400 mt-0.5">{UI_TEXT.appSubtitle}</p>

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "TodoFlow - Quản lý công việc thông minh",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Tiện ích quản lý công việc Local-First với Danh sách cây đa cấp, Bảng Kanban và Lịch tuần.",
   "icons": {
     "16": "icons/icon16.png",

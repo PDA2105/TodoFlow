@@ -5,6 +5,9 @@ import { crx } from '@crxjs/vite-plugin';
 import manifest from './manifest.json';
 
 export default defineConfig({
+  define: {
+    __APP_VERSION__: JSON.stringify(manifest.version),
+  },
   plugins: [
     react(),
     tailwindcss(),
